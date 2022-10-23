@@ -1,2 +1,2 @@
 ***
-A graph is worth a thousand words
+_A graph is worth a thousand words_
